@@ -1,0 +1,9 @@
+{
+  "name": "devops-labs-container-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny HTTP server for Docker learning",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
